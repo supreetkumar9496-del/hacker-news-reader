@@ -1,17 +1,20 @@
-# hacker_news_reader
+# Hacker News Reader App
 
-A new Flutter project.
+A Flutter application that displays top stories from Hacker News using the official Hacker News API.
 
-## Getting Started
+## Features
+- View top Hacker News stories
+- Story details screen
+- Comments section
+- Clean Flutter UI
+- API integration using HTTP package
 
-This project is a starting point for a Flutter application.
+## API Used
+https://hacker-news.firebaseio.com/v0/
 
-A few resources to get you started if this is your first Flutter project:
+## Tech Stack
+- Flutter
+- Dart
+- HTTP Package
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
